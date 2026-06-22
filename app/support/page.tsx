@@ -1,0 +1,3 @@
+import Link from 'next/link';
+const disclaimer = 'Truth Exposed AI is for entertainment, reflection, and informational purposes only. It does not prove whether someone is lying and should not be used for legal, medical, law enforcement, employment, relationship safety, or employment decisions.';
+export default function SupportPage(){return <main className="mx-auto min-h-screen max-w-3xl px-5 py-10"><Link href="/">← Home</Link><section className="card mt-6 rounded-3xl p-6"><h1 className="text-4xl font-black">Support</h1><p className="mt-4">For support, include your device, browser, approximate time, and a short description of the issue. Do not send private unlock codes in public channels.</p><p className="mt-4">{disclaimer}</p></section></main>}
