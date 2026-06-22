@@ -1,0 +1,7 @@
+node_modules
+.next
+.env*.local
+!.env.local.example
+android/.gradle
+android/app/build
+android/build
